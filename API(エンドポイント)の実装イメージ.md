@@ -13,7 +13,7 @@
 - ログインユーザーのtodo一覧をTodoTweetsテーブルから取得する
 - ログインユーザーのfolloweeをRelationsテーブルから取得する
 - followeeの`user_id`を使用して、TodoTweetsテーブルからfolloweeのtodo一覧を取得する
-- ログインユーザーのtodo一覧, followeeのtodo一覧をcreated_atが新しい順にsortする
+- 「ログインユーザーのtodo一覧」, 「followeeのtodo一覧」全部をひっくるめてcreated_atが新しい順にsortする
 - 上から100件をresponseで返す
 
 ## {user_name}
