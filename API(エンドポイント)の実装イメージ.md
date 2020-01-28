@@ -16,7 +16,7 @@
 - 「ログインユーザーのtodo一覧」, 「followeeのtodo一覧」全部をひっくるめてcreated_atが新しい順にsortする
 - 上から100件をresponseで返す
 
-## {user_name}
+## {user_id}
 
 ## followee
 
