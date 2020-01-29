@@ -31,7 +31,7 @@ Authorization: Bearer/JWT
 
 ---
 
-## Get user AP
+## Get user API
 ### Method/Endpoint
 ```http
 GET /api/v1/user
