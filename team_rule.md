@@ -4,6 +4,8 @@
 - [base-docs/git-manual.md](https://github.com/op19-it-edu/base-docs/blob/master/git-manual.md)
 - ブランチ名の先頭には、`Issue番号`を付ける
   - ローカルでブランチを見るときにどのIssueと対応したものか分かりやすくするため
+- コミットメッセージの付け方は下記を参照
+  - [Gitのコミットメッセージの書き方](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
 - コミットメッセージの最後に`Issues番号`を付ける
   - コミットから該当Issueに飛べるようにするため
   - [参考のPR](https://github.com/op19-it-edu/base-docs/pull/25/commits)
