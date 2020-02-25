@@ -14,9 +14,9 @@
 
 ### versionについて
 #### V.1.0(2月中旬完了予定)
-- userCURD
+- userCRUD
 - 認証
-- todo_tweetCURD
+- todo_tweetCRUD
 - タイムライン表示
 
 #### V.1.1
